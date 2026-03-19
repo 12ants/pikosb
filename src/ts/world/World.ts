@@ -533,8 +533,8 @@ export class World
 			Time_Scale: 1,
 			Shadows: true,
 			FXAA: true,
-			Debug_Physics: false,
-			Debug_FPS: false,
+			Debug_Physics: true,
+			Debug_FPS: true,
 			Sun_Elevation: 50,
 			Sun_Rotation: 145,
 		};
@@ -615,6 +615,13 @@ export class World
 			{
 				UIManager.setFPSVisible(enabled);
 			});
+
+		if (this.params.Debug_Physics)
+		{
+			this.cannonDebugRenderer = new CannonDebugRenderer(this.graphicsWorld, this.physicsWorld);
+		}
+
+		UIManager.setFPSVisible(this.params.Debug_FPS);
 
 		gui.open();
 	}

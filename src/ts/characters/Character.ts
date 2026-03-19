@@ -951,6 +951,7 @@ export class Character extends THREE.Object3D implements IWorldEntity
 			// Add to graphicsWorld
 			world.graphicsWorld.add(this);
 			world.graphicsWorld.add(this.raycastBox);
+			this.raycastBox.visible = world.params.Debug_Physics;
 
 			// Shadow cascades
 			this.materials.forEach((mat) =>
