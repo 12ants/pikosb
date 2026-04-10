@@ -2,11 +2,11 @@ const path = require('path');
 
 module.exports = {
     entry: {
-        app: './src/ts/sketchbook.ts'
+        app: './src/ts/pikopak.ts'
     },
     output: {
-        filename: './build/sketchbook.min.js',
-        library: 'Sketchbook',
+        filename: './build/pikopak.min.js',
+        library: 'Pikopak',
         libraryTarget: 'umd',
         path: path.resolve(__dirname)
     },

@@ -1,5 +1,5 @@
 {
-  "name": "sketchbook",
+  "name": "pikopak",
   "version": "0.4.0",
   "description": "3D playground built on three.js and cannon.js",
   "keywords": [
@@ -9,13 +9,14 @@
     "game",
     "engine",
     "typescript",
-    "sketchbook"
+    "pikopak"
   ],
-  "main": "build/sketchbook.min.js",
-  "types": "build/types/sketchbook.d.ts",
+  "main": "build/pikopak.min.js",
+  "types": "build/types/pikopak.d.ts",
   "scripts": {
     "dev": "webpack-dev-server --config webpack.dev.js",
-    "build": "webpack --config webpack.prod.js"
+    "build:types": "tsc -p tsconfig.json",
+    "build": "npm run build:types && webpack --config webpack.prod.js"
   },
   "repository": {
     "type": "git",
